@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documento - Declaración Juramentada</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="document-view">
+  <header class="site-header">
+    <div class="header-brand">
+      <h1>Documento: Declaración Juramentada</h1>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Mapa</a>
+      <a href="documento.html">Documento</a>
+    </nav>
+  </header>
+
+  <main class="layout-grid">
+    <section class="panel-content" aria-label="Documento anotado">
+        <p>Muevete hacia los lados y haz scroll para ver el documento completo. Toca los + para ver recomendacines sobre como diligenciar los campos en el documento.</p>
+        <a href="ejemplo.pdf" target="_blank" rel="noopener noreferrer">Ejemplo de declaración juramentada</a>
+
+      <div class="annotation-actions" id="annotation-actions">
+        <!-- <button id="add-tooltip-btn" class="option-button">Agregar tooltip</button>
+        <button id="export-tooltips-btn" class="option-button">Exportar tooltips</button>
+        <button id="import-tooltips-btn" class="option-button">Importar tooltips</button>
+        <span id="annotation-mode-label" style="font-size:0.95rem;color:#475569;">Haz clic en un marcador o en una página para editar.</span> -->
+      </div>
+      <input id="import-tooltip-file" type="file" accept="application/json,.json" style="display:none" />
+      <div class="pdf-container" id="pdf-container">
+        <div id="pdf-pages"></div>
+      </div>
+
+      <div id="tooltip-editor" class="details-card hidden">
+        <h3>Editor de tooltip</h3>
+        <p id="editor-info">Selecciona un marcador para editar su texto.</p>
+        <label for="editor-field">Campo asociado</label>
+        <input id="editor-field" type="text" style="width:100%;margin-bottom:0.75rem;padding:0.7rem;border:1px solid #d1d5db;border-radius:0.75rem;" placeholder="field_exporter_name" />
+        <label for="editor-text">Texto del tooltip</label>
+        <textarea id="editor-text" rows="4" style="width:100%;margin-top:0.35rem;padding:0.7rem;border:1px solid #d1d5db;border-radius:0.75rem;"></textarea>
+        <div style="display:flex;gap:8px;margin-top:8px;">
+          <button id="editor-save" class="option-button">Guardar</button>
+          <button id="editor-cancel" class="option-button">Cancelar</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Usa el enlace del encabezado para volver al mapa.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/pdfjs-dist@3.9.179/build/pdf.min.js"></script>
+  <script>
+    if (window.pdfjsLib) {
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://unpkg.com/pdfjs-dist@3.9.179/build/pdf.worker.min.js';
+    }
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

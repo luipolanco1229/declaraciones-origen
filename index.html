@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Declaraciones de Origen - Mapa Mundial</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-brand">
+      <h1>Declaraciones Juramentadas de Origen</h1>
+      <p>Explora el mapa mundial y selecciona un país para ver opciones e información relevante.</p>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Mapa</a>
+      <a href="documento.html">Documento</a>
+    </nav>
+  </header>
+
+  <main class="layout-grid">
+    <section id="map" class="map-container" aria-label="Mapa mundial interactivo"></section>
+
+    <aside class="info-panel" aria-label="Panel de información del país">
+      <div class="panel-content">
+        <h2 id="country-title">Haz clic en un país</h2>
+        <p id="country-description">El panel mostrará las opciones e información al seleccionar una nación.</p>
+
+        <div id="country-options" class="options-list"></div>
+
+        <div id="option-details" class="details-card hidden"></div>
+      </div>
+    </aside>
+  </main>
+
+    <!-- <section class="panel-content" aria-label="Documento anotado">
+      <h2>Documento: Declaración Juramentada (ejemplo)</h2>
+      <p>La vista del archivo PDF se ha movido a una nueva ventana para evitar que el zoom rompa los tooltips.</p>
+      <p>Abre el documento en otra ventana para ver y editar los tooltips sincronizados.</p>
+      <p><a href="documento.html">Abrir Documento</a></p>
+    </section> -->
+
+  <footer class="site-footer">
+    <p>Proyecto académico con Leaflet.js y GeoJSON. El documento está disponible desde el enlace en el encabezado.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="countryData.js"></script>
+  <!-- PDF.js (for pixel-perfect rendering) -->
+  <script src="https://unpkg.com/pdfjs-dist@3.9.179/build/pdf.min.js"></script>
+  <script>
+    // configure worker
+    if (window.pdfjsLib) {
+      window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://unpkg.com/pdfjs-dist@3.9.179/build/pdf.worker.min.js';
+    }
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
