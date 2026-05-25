@@ -271,6 +271,102 @@ window.countryInfo = {
       }
     ]
   },
+  AUS: {
+    name: "Australia",
+    summary: "Información del Sistema Generalizado de Preferencias (SGP) para Australia.",
+    options: [
+      {
+        id: "acuerdo",
+        title: "Nombre del acuerdo",
+        summary: "Nombre oficial del sistema de preferencias.",
+        details: "Sistema Generalizado de Preferencias S.G.P."
+      },
+      {
+        id: "criterios",
+        title: "Criterios de origen",
+        summary: "Enlace al documento de criterios de origen para SGP.",
+        details: "<a href=\"https://www.dian.gov.co/aduanas/aspectecmercancias/Origen1/2_4_19_1_1_SGP_Resena.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ver criterios de origen del Sistema Generalizado de Preferencias (SGP)</a>."
+      },
+      {
+        id: "normas",
+        title: "Norma de origen",
+        summary: "Norma de origen específica para Australia bajo SGP.",
+        details: "<a href=\"https://www.dian.gov.co/aduanas/aspectecmercancias/Origen1/2_4_19_3_4_SGP_UNCTAD_Australia_2018.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ver norma de origen para Australia</a>."
+      }
+    ]
+  },
+  JPN: {
+    name: "Japón",
+    summary: "Información del Sistema Generalizado de Preferencias (SGP) para Japón.",
+    options: [
+      {
+        id: "acuerdo",
+        title: "Nombre del acuerdo",
+        summary: "Nombre oficial del sistema de preferencias.",
+        details: "Sistema Generalizado de Preferencias S.G.P."
+      },
+      {
+        id: "criterios",
+        title: "Criterios de origen",
+        summary: "Enlace al documento de criterios de origen para SGP.",
+        details: "<a href=\"https://www.dian.gov.co/aduanas/aspectecmercancias/Origen1/2_4_19_1_1_SGP_Resena.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ver criterios de origen del Sistema Generalizado de Preferencias (SGP)</a>."
+      },
+      {
+        id: "normas",
+        title: "Norma de origen",
+        summary: "Norma de origen específica para Japón bajo SGP.",
+        details: "<a href=\"https://www.dian.gov.co/aduanas/aspectecmercancias/Origen1/2_4_19_3_5_SGP_UNCTAD_Japan_2017.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ver norma de origen para Japón</a>."
+      }
+    ]
+  },
+  NZL: {
+    name: "Nueva Zelanda",
+    summary: "Información del Sistema Generalizado de Preferencias (SGP) para Nueva Zelanda.",
+    options: [
+      {
+        id: "acuerdo",
+        title: "Nombre del acuerdo",
+        summary: "Nombre oficial del sistema de preferencias.",
+        details: "Sistema Generalizado de Preferencias S.G.P."
+      },
+      {
+        id: "criterios",
+        title: "Criterios de origen",
+        summary: "Enlace al documento de criterios de origen para SGP.",
+        details: "<a href=\"https://www.dian.gov.co/aduanas/aspectecmercancias/Origen1/2_4_19_1_1_SGP_Resena.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ver criterios de origen del Sistema Generalizado de Preferencias (SGP)</a>."
+      },
+      {
+        id: "normas",
+        title: "Norma de origen",
+        summary: "Norma de origen específica para Nueva Zelanda bajo SGP.",
+        details: "<a href=\"https://www.dian.gov.co/aduanas/aspectecmercancias/Origen1/2_4_19_3_6_SGP_UNCTAD_Nueva_Zelanda_1999.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ver norma de origen para Nueva Zelanda</a>."
+      }
+    ]
+  },
+  TUR: {
+    name: "Turquía",
+    summary: "Información del Sistema Generalizado de Preferencias (SGP) para Turquía.",
+    options: [
+      {
+        id: "acuerdo",
+        title: "Nombre del acuerdo",
+        summary: "Nombre oficial del sistema de preferencias.",
+        details: "Sistema Generalizado de Preferencias S.G.P."
+      },
+      {
+        id: "criterios",
+        title: "Criterios de origen",
+        summary: "Enlace al documento de criterios de origen para SGP.",
+        details: "<a href=\"https://www.dian.gov.co/aduanas/aspectecmercancias/Origen1/2_4_19_1_1_SGP_Resena.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ver criterios de origen del Sistema Generalizado de Preferencias (SGP)</a>."
+      },
+      {
+        id: "normas",
+        title: "Norma de origen",
+        summary: "Norma de origen específica para Turquía bajo SGP.",
+        details: "<a href=\"https://www.dian.gov.co/aduanas/aspectecmercancias/Origen1/2_4_19_3_7_SGP_UNCTAD_Turquia_2017.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Ver norma de origen para Turquía</a>."
+      }
+    ]
+  },
   CYP: {
     name: "Chipre",
     summary: "Información del acuerdo UE-Colombia, Perú y Ecuador para Chipre.",
@@ -1393,14 +1489,5 @@ window.countryInfo = {
   You can add more country ISO A3 codes above to customize individual country pages.
 */
 window.defaultCountryInfo = {
-  name: "País sin datos específicos",
-  summary: "No se encontró información específica para este país. Puedes agregarlo en countryData.js usando su código ISO A3.",
-  options: [
-    {
-      id: "default",
-      title: "Agregar información",
-      summary: "Revisa countryData.js para agregar contenido propio.",
-      details: "El archivo countryData.js guarda la información editable. Copia un bloque existente y modifica el código ISO A3, el título, el resumen y los detalles para soportar más países."
-    }
-  ]
+  name: "En el momento no hay acuerdo con Colombia",
 };
